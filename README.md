@@ -82,6 +82,17 @@ The installer creates an `installed.flag` marker and uses `%LOCALAPPDATA%`
 instead, so the two builds do not share data. The NSIS installer also includes
 a normal uninstall entry under Apps & Features.
 
+## macOS
+
+A community-converted macOS build is published with the releases:
+
+- Apple Silicon (arm64)
+- macOS 14.2 or newer
+- Distributed as a DMG with a matching `.sha256` checksum file
+
+The macOS build is unsigned. If Gatekeeper blocks it, right-click the app and
+choose **Open**.
+
 ## Signing in
 
 Use **Sign in to like tracks** in the sidebar. A window opens on
